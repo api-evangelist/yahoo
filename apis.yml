@@ -140,6 +140,16 @@ common:
     url: data-model/yahoo-data-model.yml
   - type: Components
     url: components/yahoo-components.yml
+  - type: UsageTerms
+    url: terms/yahoo-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/yahoo-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/yahoo-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/yahoo-ai-preferences.yml
+  - type: DataLicense
+    url: data-license/yahoo-data-license.yml
 apis:
   - aid: yahoo:yahoo
     name: Yahoo Fantasy Sports API
